@@ -1,0 +1,17 @@
+item_id,structure_type,condition,sentence,disambiguation_word,disambiguation_word_index,ambiguous_region_start,ambiguous_region_end,notes,source
+npz_01,NP/Z,ambiguous,While the man hunted the deer ran into the woods,ran,6,3,5,Classic NP/Z garden path,Bever 1970
+npz_01,NP/Z,unambiguous,While the man hunted the deer it ran into the woods,ran,7,3,5,Pronoun disambiguates,Bever 1970
+npz_02,NP/Z,ambiguous,While the woman cleaned the dishes fell off the counter,fell,6,3,5,NP/Z with inanimate object,
+npz_02,NP/Z,unambiguous,While the woman cleaned the dishes they fell off the counter,fell,7,3,5,Pronoun disambiguates,
+npz_03,NP/Z,ambiguous,After the boy kicked the ball rolled down the hill,rolled,6,3,5,NP/Z sports context,
+npz_03,NP/Z,unambiguous,After the boy kicked the ball it rolled down the hill,rolled,7,3,5,Pronoun disambiguates,
+nps_01,NP/S,ambiguous,The doctor told the patient that he was having trouble with to leave,to,11,3,5,NP/S with sentential complement,Frazier & Rayner 1982
+nps_01,NP/S,unambiguous,The doctor told the patient to leave the office immediately after lunch,to,5,3,5,Direct infinitive complement,Frazier & Rayner 1982
+nps_02,NP/S,ambiguous,The teacher warned the students that the test was about to cheat,to,10,3,5,NP/S warning context,
+nps_02,NP/S,unambiguous,The teacher warned the students to stop cheating on the test immediately,to,5,3,5,Direct infinitive,
+mvrr_01,MV/RR,ambiguous,The horse raced past the barn fell,fell,6,2,5,Classic MV/RR reduced relative,Bever 1970
+mvrr_01,MV/RR,unambiguous,The horse that was raced past the barn fell,fell,8,2,8,Full relative clause,Bever 1970
+mvrr_02,MV/RR,ambiguous,The boat floated down the river sank,sank,6,2,5,MV/RR with boat,
+mvrr_02,MV/RR,unambiguous,The boat that was floated down the river sank,sank,8,2,7,Full relative clause,
+mvrr_03,MV/RR,ambiguous,The evidence examined by the lawyer turned out to be unreliable,turned,6,2,5,MV/RR with abstract noun,
+mvrr_03,MV/RR,unambiguous,The evidence that was examined by the lawyer turned out to be unreliable,turned,8,2,7,Full relative clause,

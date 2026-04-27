@@ -1,0 +1,22 @@
+# ── Model registry ─────────────────────────────────────────────
+# Each entry defines a model used in the experiment.
+# family: causal | masked
+# hf_name: Hugging Face model identifier
+
+causal:
+  - name: gpt2
+    hf_name: gpt2
+  - name: gpt2-medium
+    hf_name: gpt2-medium
+  - name: pythia-160m
+    hf_name: EleutherAI/pythia-160m
+  - name: pythia-410m
+    hf_name: EleutherAI/pythia-410m
+
+masked:
+  - name: bert-base-uncased
+    hf_name: bert-base-uncased
+  - name: roberta-base
+    hf_name: roberta-base
+  - name: deberta-v3-base
+    hf_name: microsoft/deberta-v3-base

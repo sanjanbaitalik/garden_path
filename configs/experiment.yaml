@@ -1,0 +1,52 @@
+# ── Experiment configuration ───────────────────────────────────
+# All paths are relative to the project root.
+
+seed: 42
+
+# ── Data ───────────────────────────────────────────────────────
+stimuli_path: data/raw/garden_path_stimuli.csv
+
+# ── Device / resources ─────────────────────────────────────────
+device: auto          # auto | cpu | cuda | cuda:0
+batch_size: 8
+max_seq_length: 128
+
+# ── Model selection ────────────────────────────────────────────
+models_config: configs/models.yaml
+
+# Which models to actually run (names from models.yaml).
+# Leave empty [] to run all.
+run_causal: []
+run_masked: []
+
+# ── Output directories ─────────────────────────────────────────
+output_dir: outputs
+tables_dir: outputs/tables
+figures_dir: outputs/figures
+caches_dir: outputs/caches
+logs_dir: outputs/logs
+
+# ── Hidden-state extraction ────────────────────────────────────
+extract_hidden_states: true
+hidden_layers: all     # all | last | list of ints e.g. [0,6,11]
+
+# ── Attention extraction ───────────────────────────────────────
+extract_attention: true
+
+# ── Recovery metric parameters ─────────────────────────────────
+recovery:
+  epsilon: 0.5         # threshold for recovery (surprisal diff)
+  k: 2                 # consecutive words below epsilon
+  window_W: 5          # post-disambiguation window for excess surprisal
+
+# ── Statistics ─────────────────────────────────────────────────
+bootstrap:
+  n_iterations: 10000
+  ci_level: 0.95
+
+# ── Figures ────────────────────────────────────────────────────
+figure:
+  dpi: 300
+  format: [png, pdf]
+  font_size: 10
+  line_width: 1.5
